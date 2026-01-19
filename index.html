@@ -3,9 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="game-container">
+        <h1>🎮 Rock Paper Scissors</h1>
+        
+        <div class="buttons">
+            <button id="rock">✊ Rock</button>
+            <button id="paper">✋ Paper</button>
+            <button id="scissors">✌️ Scissors</button>
+        </div>
+        
+        <div id="results">
+            <div id="score">Player: 0 | Computer: 0</div>
+            <div id="round-result">Choose your weapon to start!</div>
+            <div id="game-status"></div>
+        </div>
+        
+        <button id="reset">Play Again</button>
+    </div>
+
     <script src="rps.js"></script>
 </body>
 </html>
